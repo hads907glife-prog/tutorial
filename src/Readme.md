@@ -1,0 +1,2 @@
+Llovía de costado y Tami llevaba un paraguas rojo que parecía semáforo. En la esquina, Nico se cubría con una carpeta. Tami dudó: si lo compartía, ella también se mojaría un poco. Dio un paso y puso el paraguas en el medio. Llegaron con hombros húmedos y sonrisas secas.
+Idea de cierre: A veces compartir no evita la lluvia, pero sí el frío. 
